@@ -168,7 +168,7 @@ My Stellar Team
 - Inger Kavlie, MS in progress, UiO.
 - Noor Fatima, MS in progress, UiO. 
 - Arangan Subramaniam, MS, in progress, UiO.
-- Frida Marie Engøy Westby, MS in progress, UiO.
+- Frida Marie Engøy Westby, MS UiO, first job after graduation: full-time at The Norwegian Water Resources and Energy Directorate.  
 - Preben Nicholai Castberg, MS UiO, first job after graduation: full-time at Capgemini.
 - Kjetil Karstensen Indrehus, MS UiO, first job after graduation: full-time at Bekk Consulting.
 
@@ -197,11 +197,13 @@ Major Collaborators
 
 - [Dan Alistarh](https://people.csail.mit.edu/alistarh/)
 - [Volkan Cevher](https://people.epfl.ch/volkan.cevher?lang=en)
-- [Arnoldo Frigessi](https://www.med.uio.no/imb/english/people/aca/frigessi/)
-- [Anis Yazidi](https://www.mn.uio.no/ifi/personer/vit/anisy/) 
-- [Ole Christian Lingjærde](https://www.mn.uio.no/ifi/personer/vit/ole/)
-- [Benjamin Ricaud](https://en.uit.no/ansatte/person?p_document_id=741975)
 - [Sylvia Richardson](https://www.mrc-bsu.cam.ac.uk/people/in-alphabetical-order/n-to-s/sylvia-richardson/)
+- [Arnoldo Frigessi](https://www.med.uio.no/imb/english/people/aca/frigessi/)
+- [Ingrid Hobæk Haff](https://www.mn.uio.no/math/personer/vit/ingrihaf/) 
+- [Anis Yazidi](https://www.mn.uio.no/ifi/personer/vit/anisy/)
+- [Elham Dolatabadi](https://www.elhamdolatabadi.com/)
+- [Pascal Germain](https://www.pascalgermain.info/)
+- [Loubna Benabbou](https://mila.quebec/en/directory/loubna-benabbou)
 - [Daniel M. Roy](http://danroy.org/)
 - [Kristoffer Wickstrøm](https://uit.no/ansatte/kristoffer.k.wickstrom)
 
