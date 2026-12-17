@@ -168,7 +168,7 @@ My Stellar Team
 - Inger Kavlie, MS in progress, UiO.
 - Noor Fatima, MS in progress, UiO. 
 - Arangan Subramaniam, MS, in progress, UiO.
-- Frida Marie Engøy Westby, MS UiO, first job after graduation: full-time at The Norwegian Water Resources and Energy Directorate.  
+- Frida Marie Engøy Westby, MS UiO, first job after graduation: full-time at Norwegian Water Resources and Energy Directorate.  
 - Preben Nicholai Castberg, MS UiO, first job after graduation: full-time at Capgemini.
 - Kjetil Karstensen Indrehus, MS UiO, first job after graduation: full-time at Bekk Consulting.
 
@@ -184,8 +184,8 @@ My Stellar Team
 - Karen Stølan Nielsen, summer intern, UiO.
 	
 - Co-supervision at the University of Toronto and EPFL  
-	- Anh Duc Nguyen, undergraduate intern, EPFL.    
-	- Thomas Michaelsen Pethick, Ph.D. in progress, EPFL.
+	- Anh Duc Nguyen, undergraduate intern EPFL, first job after graduation: PhD at Carnegie Mellon University.    
+	- Thomas Michaelsen Pethick, Ph.D. EPFL, first job after graduation: PostDoc at Harvard.
 	- Wanyun Xie, MSc KTH,  first job after graduation: Ph.D. at EPFL.
 	- Fartash Faghri, Ph.D. UoT, first job after graduation: research scientist at Apple.
 	- Iman Tabrizian, M.A.Sc. UoT, first job after graduation: full-time engineer at NVIDIA.
