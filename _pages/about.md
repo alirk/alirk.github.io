@@ -17,6 +17,7 @@ My current research is focused on **understanding how the input data distributio
 
 Recent News
 ======  
+- 12/2026 Three papers accepted at **ICLR 2027**!
 - 10/2026 I serve as a Senior Area Chair of ICML 2027.
 - 9/2026 Two papers accepted at **NeurIPS 2026**!
 - 1/2026 One Submission and One Accept at **ICLR 2026**!
@@ -184,7 +185,7 @@ My Stellar Team
 - Karen Stølan Nielsen, summer intern, UiO.
 	
 - Co-supervision at the University of Toronto and EPFL  
-	- Anh Duc Nguyen, undergraduate intern EPFL, first job after graduation: PhD at Carnegie Mellon University.    
+	- Anh Duc Nguyen, undergraduate intern EPFL, first job after graduation: Ph.D. at Carnegie Mellon University.    
 	- Thomas Michaelsen Pethick, Ph.D. EPFL, first job after graduation: PostDoc at Harvard.
 	- Wanyun Xie, MSc KTH,  first job after graduation: Ph.D. at EPFL.
 	- Fartash Faghri, Ph.D. UoT, first job after graduation: research scientist at Apple.
