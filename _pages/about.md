@@ -158,6 +158,7 @@ My Stellar Team
 
 - Christina Runkel, PostDoc Fellow, MLReal Project, INTEGREAT, TRUST. 
 
+- Vebjørn Haug Kåsene, Ph.D. in progress, UiO.
 - Tobias Müller, Ph.D. in progress, UiO.
 - Adrian Duric, Ph.D. in progress, UiO.
 - Sigurd Holmsen, Ph.D. in progress, UiO.
