@@ -69,16 +69,22 @@ Recent News
 
 Selected Publications
 ======
+<img style="float: left;" src="/images/2PTC.png" width="300"/> When large language models are compressed, a quantizer such as GPTQ fits a small set of allowed values (a codebook) on the original weights. We refit the codebook on that trajectory and quantize again from the same starting weights and achieve **a new SotA on challenging 2-bit post-training quantization of frontier models**.
+
+Josep Peiró Ramos, Ola Karlstad, Adrian Duric, Christina Runkel, Ali Ramezani-Kebrya, **Two-pass Trajectory Calibration for Post-training Quantization**, ICLR 2027.  
+[pdf](https://openreview.net/pdf?id=m8YL42U0m0){: .btn--research} [arXiv](https://arxiv.org/abs/2612.37417){: .btn--research} [code](https://github.com/JosepPeiro/2PTC){: .btn--research} [openreview](https://openreview.net/forum?id=m8YL42U0m0)){: .btn--research}
+
 <img style="float: left;" src="/images/VINE.png" width="300"/> We propose a computationally efficient and interpretable mutual information estimator **VINE** built on non-parametric vine copulas with a closed-form expression for the density ratio under a simplified D-vine copula model. VINE is **more robust to high dimensions** and **improves estimation error compared to SotA neural mutual information estimators**.
 
-Sigurd Holmsen, Berit Omli Øksnes, Ingrid Hobæk Haff, Sylvia Richardson and Ali Ramezani-Kebrya,  **Non-Parametric Mutual Information Estimation with Vine Copulas**, NeurIPS 2026.  
+Sigurd Holmsen, Berit Omli Øksnes, Ingrid Hobæk Haff, Sylvia Richardson and Ali Ramezani-Kebrya,  **Non-Parametric Mutual Information Estimation with Vine Copulas**, NeurIPS 2026.
+[pdf](https://openreview.net/pdf?id=G2wwtzIvKy){: .btn--research} [arXiv](https://arxiv.org/pdf/2611.07693){: .btn--research} [openreview](https://openreview.net/forum?id=G2wwtzIvKy#discussion)){: .btn--research}  
 
 
 
 <img style="float: left;" src="/images/Cogni.png" width="300"/> Inspired by Cognitive Load Theory, we developed **logic puzzles with controlling proxies of three types of cognitive load on human working memory when solving problems**. CogniLoad generates **random logic puzzles very efficiently without requiring any external knowledge or retrieval just assessing** inherent brain of reasoning LLMs. 22 SotA reasoning LLMs are evaluated. 
 
 Daniel Kaiser, Arnoldo Frigessi, Ali Ramezani-Kebrya, and Benjamin Ricaud, **CogniLoad: A Synthetic Natural Language Reasoning Benchmark With Tunable Length, Intrinsic Difficulty, and Distractor Density**, ICLR 2026.  
-[pdf](https://openreview.net/pdf?id=5XmZ5f5QVw){: .btn--research} [arXiv](https://arxiv.org/abs/2509.18458){: .btn--research} [openreview](https://openreview.net/forum?id=5XmZ5f5QVw&referrer=%5Bthe%20profile%20of%20Arnoldo%20Frigessi%5D(%2Fprofile%3Fid%3D~Arnoldo_Frigessi1)){: .btn--research}
+[pdf](https://openreview.net/pdf?id=0Sex2H5Jnn){: .btn--research} [arXiv](https://arxiv.org/abs/2509.18458){: .btn--research} [code](https://github.com/kaiserdan/cogniload){: .btn--research} [openreview](https://openreview.net/forum?id=0Sex2H5Jnn)){: .btn--research}
 
 
 <img style="float: left;" src="/images/AAL.png" width="300"/> As algorithms make more **decisions that affect people’s lives**. It is crucial that we understand their reasoning.

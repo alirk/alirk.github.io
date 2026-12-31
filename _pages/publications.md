@@ -7,19 +7,26 @@ author_profile: true
 
 LLMs and Reasoning Models   
 ======
+Daniel Kaiser, Arnoldo Frigessi, Ali Ramezani-Kebrya, and Benjamin Ricaud, **Beyond Accuracy: Decomposing the Reasoning Efficiency of LLMs**, ICLR 2027.  
+[pdf](https://openreview.net/pdf?id=PDY16DEbpT){: .btn--research} [arXiv](https://arxiv.org/abs/2602.09805){: .btn--research} [openreview](https://openreview.net/forum?id=PDY16DEbpT)){: .btn--research}
 
 Daniel Kaiser, Arnoldo Frigessi, Ali Ramezani-Kebrya, and Benjamin Ricaud, **CogniLoad: A Synthetic Natural Language Reasoning Benchmark With Tunable Length, Intrinsic Difficulty, and Distractor Density**, ICLR 2026.  
-[pdf](https://openreview.net/pdf?id=5XmZ5f5QVw){: .btn--research} [arXiv](https://arxiv.org/abs/2509.18458){: .btn--research} [openreview](https://openreview.net/forum?id=5XmZ5f5QVw&referrer=%5Bthe%20profile%20of%20Arnoldo%20Frigessi%5D(%2Fprofile%3Fid%3D~Arnoldo_Frigessi1)){: .btn--research}
+[pdf](https://openreview.net/pdf?id=0Sex2H5Jnn){: .btn--research} [arXiv](https://arxiv.org/abs/2509.18458){: .btn--research} [code](https://github.com/kaiserdan/cogniload){: .btn--research} [openreview](https://openreview.net/forum?id=0Sex2H5Jnn)){: .btn--research}
 
 -----
 
-Deep Learning   
+Deep Learning and Sustainable AI    
 ======
-Sigurd Holmsen, Berit Omli Øksnes, Ingrid Hobæk Haff, Sylvia Richardson and Ali Ramezani-Kebrya,  **Non-Parametric Mutual Information Estimation with Vine Copulas**, NeurIPS 2026.
+Josep Peiró Ramos, Ola Karlstad, Adrian Duric, Christina Runkel, Ali Ramezani-Kebrya, **Two-pass Trajectory Calibration for Post-training Quantization**, ICLR 2027.  
+[pdf](https://openreview.net/pdf?id=m8YL42U0m0){: .btn--research} [arXiv](https://arxiv.org/abs/2612.37417){: .btn--research} [code](https://github.com/JosepPeiro/2PTC){: .btn--research} [openreview](https://openreview.net/forum?id=m8YL42U0m0)){: .btn--research}
 
+Adrian Duric, Preben Nicholai Castberg, Oskar Høgberg Simensen, Ola Karlstad, Kristoffer Knutsen Wickstrøm, Christina Runkel, Ali Ramezani-Kebrya, **Layer-wise Adaptive Gradient Compression with Generalized Error Estimation**, ICLR 2027.  
+[pdf](https://openreview.net/pdf?id=MhiweC44cB){: .btn--research} [arXiv](https://arxiv.org/abs/2612.40589){: .btn--research} [code](https://github.com/adrianduric/GenComp){: .btn--research} [openreview](https://openreview.net/forum?id=MhiweC44cB)){: .btn--research}
+
+Sigurd Holmsen, Berit Omli Øksnes, Ingrid Hobæk Haff, Sylvia Richardson and Ali Ramezani-Kebrya,  **Non-Parametric Mutual Information Estimation with Vine Copulas**, NeurIPS 2026.
+[pdf](https://openreview.net/pdf?id=G2wwtzIvKy){: .btn--research} [arXiv](https://arxiv.org/pdf/2611.07693){: .btn--research} [openreview](https://openreview.net/forum?id=G2wwtzIvKy#discussion)){: .btn--research}
 
 Anh Duc Nguyen, Ilia Markov, Frank Zhengqing Wu, Ali Ramezani-Kebrya, Kimon Antonakopoulos, Dan Alistarh, and Volkan Cevher, **Layer-wise Quantization for Quantized Optimistic Dual Averaging**, ICML 2025.[pdf](https://openreview.net/pdf?id=J6LYjEOxbz){: .btn--research} [poster](https://icml.cc/media/PosterPDFs/ICML%202025/45711.png?t=1752150381.1365473){: .btn--research} [openreview](https://openreview.net/forum?id=J6LYjEOxbz&noteId=XPlechyXOj){: .btn--research} [arXiv](https://arxiv.org/abs/2505.14371){: .btn--research}
-
 
 Ali Ramezani-Kebrya\*, Kimon Antonakopoulos\*, Igor Krawczuk\*, Justin Deschenaux\*, and Volkan Cevher, **Distributed Extra-gradient with Optimal Complexity and Communication Guarantees**, ICLR 2023.  
 [pdf](https://openreview.net/pdf?id=b3itJyarLM0){: .btn--research} [bib](https://scholar.googleusercontent.com/scholar.bib?q=info:0Rc5SDH6BLEJ:scholar.google.com/&output=citation&scisdr=Cpu_FFPiEKCS49Q_XLg:AJ9-iYsAAAAAZEk5RLiokHqP3Zwtjs3yxY4tW3g&scisig=AJ9-iYsAAAAAZEk5RPim2bqJoOMe3WMWc15niVM&scisf=4&ct=citation&cd=-1&hl=en){: .btn--research} [code](https://github.com/LIONS-EPFL/QGENX){: .btn--research} [openreview](https://openreview.net/forum?id=b3itJyarLM0){: .btn--research} 
@@ -56,8 +63,9 @@ Ali Ramezani-Kebrya\*, Iman Tabrizian\*, Fartash Faghri, and Petar Popovski, **M
 
 ML Theory 
 ======
-Johan Mylius-Kroken, Elisabeth Wetzer, Ali Ramezani-Kebrya, Robert Jenssen and Kristoffer Knutsen Wickstrøm, **Intrinsic Information Theoretic Analysis of ReLU Nets**, NeurIPS 2026. 
-
+Johan Mylius-Kroken, Elisabeth Wetzer, Ali Ramezani-Kebrya, Robert Jenssen and Kristoffer Knutsen Wickstrøm, **Intrinsic Information Theoretic Analysis of ReLU Nets**, NeurIPS 2026.
+[website](https://johanmkr.github.io/Intrinsic-IT-analysis-of-ReLU-nets/){: .btn--research} [pdf](https://openreview.net/pdf?id=4dnKZPefBt){: .btn--research} [arXiv](https://arxiv.org/abs/2610.36864){: .btn--research} [code](https://github.com/Johanmkr/Intrinsic-IT-analysis-of-ReLU-nets){: .btn--research} [openreview](https://openreview.net/forum?id=4dnKZPefBt#discussion)){: .btn--research}
+ 
 Ali Ramezani-Kebrya, Kimon Antonakopoulos, Volkan Cevher, Ashish Khisti, and Ben Liang, **On the Generalization of Stochastic Gradient Descent with Momentum**, Journal of Machine Learning Research, vol. 25, pp. 1-56, Jan. 2024.  
 [pdf](https://jmlr.org/papers/v25/22-0068.html){: .btn--research} [bib](https://jmlr.org/papers/v25/22-0068.bib){: .btn--research} [arXiv](https://arxiv.org/abs/1809.04564){: .btn--research} 
 
