@@ -11,7 +11,7 @@ I am an Associate Professor (with tenure) in the [Department of Informatics](htt
 
 Before joining UiO, I was a Senior Scientific Collaborator at [EPFL](https://www.epfl.ch/en/), working with [Prof. Volkan Cevher](https://people.epfl.ch/volkan.cevher?lang=en) in [Laboratory for Information and Inference Systems (LIONS)](https://www.epfl.ch/labs/lions/). Before joining LIONS, I was an [NSERC Postdoctoral Fellow](https://www.nserc-crsng.gc.ca/students-etudiants/pd-np/pdf-bp_eng.asp) at the [Vector Institute](https://vectorinstitute.ai/) in Toronto working with [Prof. Daniel M. Roy](http://danroy.org/). I received my Ph.D. from the [University of Toronto](https://www.utoronto.ca/) where I was very fortunate to be advised by [Prof. Ben Liang](https://www.comm.utoronto.ca/~liang/) and [Prof. Min Dong](https://sites.google.com/ontariotechu.net/dong?pli=1). 
 
-My current research is focused on **understanding how the input data distribution is encoded within layers of neural networks** and developing **theoretical concepts** and **practical tools** to minimize the statistical risk under resource constraints and realistic settings referring to **statistical and system** characteristics contrary to an ideal learning setting. My current research topics: **Trustworthy AI**, **Deep Learning**, **Learning Theory**, **LLMs and Reasoning Models**, and **Emotion Recognition** and **Co-creative AI**.
+My current research is focused on **understanding how the input data distribution is encoded within layers of neural networks** and developing **theoretical concepts** and **practical tools** to minimize the statistical risk under resource constraints and realistic settings referring to **statistical and system** characteristics contrary to an ideal learning setting. My current research topics: **Trustworthy AI**, **Deep Learning and Sustainable AI**, **Learning Theory**, **LLMs and Reasoning Models**, and **AI for Climate Sciences** and **Co-creative AI**.
 
 -----
 
@@ -69,22 +69,22 @@ Recent News
 
 Selected Publications
 ======
-<img style="float: left;" src="/images/2PTC.png" width="310"/> When large language models are compressed, a quantizer such as GPTQ fits a small set of allowed values (a codebook) on the original weights. We refit the codebook on that trajectory and quantize again from the same starting weights and achieve **a new SotA on challenging 2-bit post-training quantization of frontier models**.
+<img style="float: left;" src="/images/2PTC.png" width="290"/> When large language models are compressed, a quantizer such as GPTQ fits a small set of allowed values (a codebook) on the original weights. We refit the codebook on that trajectory and quantize again from the same starting weights and achieve **a new SotA on challenging 2-bit post-training quantization of frontier models**.
 
 Josep Peiró Ramos, Ola Karlstad, Adrian Duric, Christina Runkel, Ali Ramezani-Kebrya, **Two-pass Trajectory Calibration for Post-training Quantization**, ICLR 2027.  
-[pdf](https://openreview.net/pdf?id=m8YL42U0m0){: .btn--research} [arXiv](https://arxiv.org/abs/2612.37417){: .btn--research} [code](https://github.com/JosepPeiro/2PTC){: .btn--research} [openreview](https://openreview.net/forum?id=m8YL42U0m0)){: .btn--research}
+[pdf](https://openreview.net/pdf?id=m8YL42U0m0){: .btn--research} [arXiv](https://arxiv.org/abs/2612.37417){: .btn--research} [code](https://github.com/JosepPeiro/2PTC){: .btn--research} [openreview](https://openreview.net/forum?id=m8YL42U0m0){: .btn--research}
 
 <img style="float: left;" src="/images/VINE.png" width="300"/> We propose a computationally efficient and interpretable mutual information estimator **VINE** built on non-parametric vine copulas with a closed-form expression for the density ratio under a simplified D-vine copula model. VINE is **more robust to high dimensions** and **improves estimation error compared to SotA neural mutual information estimators**.
 
 Sigurd Holmsen, Berit Omli Øksnes, Ingrid Hobæk Haff, Sylvia Richardson and Ali Ramezani-Kebrya,  **Non-Parametric Mutual Information Estimation with Vine Copulas**, NeurIPS 2026.
-[pdf](https://openreview.net/pdf?id=G2wwtzIvKy){: .btn--research} [arXiv](https://arxiv.org/pdf/2611.07693){: .btn--research} [openreview](https://openreview.net/forum?id=G2wwtzIvKy#discussion)){: .btn--research}  
+[pdf](https://openreview.net/pdf?id=G2wwtzIvKy){: .btn--research} [arXiv](https://arxiv.org/pdf/2611.07693){: .btn--research} [openreview](https://openreview.net/forum?id=G2wwtzIvKy#discussion){: .btn--research}  
 
 
 
 <img style="float: left;" src="/images/Cogni.png" width="300"/> Inspired by Cognitive Load Theory, we developed **logic puzzles with controlling proxies of three types of cognitive load on human working memory when solving problems**. CogniLoad generates **random logic puzzles very efficiently without requiring any external knowledge or retrieval just assessing** inherent brain of reasoning LLMs. 22 SotA reasoning LLMs are evaluated. 
 
 Daniel Kaiser, Arnoldo Frigessi, Ali Ramezani-Kebrya, and Benjamin Ricaud, **CogniLoad: A Synthetic Natural Language Reasoning Benchmark With Tunable Length, Intrinsic Difficulty, and Distractor Density**, ICLR 2026.  
-[pdf](https://openreview.net/pdf?id=0Sex2H5Jnn){: .btn--research} [arXiv](https://arxiv.org/abs/2509.18458){: .btn--research} [code](https://github.com/kaiserdan/cogniload){: .btn--research} [openreview](https://openreview.net/forum?id=0Sex2H5Jnn)){: .btn--research}
+[pdf](https://openreview.net/pdf?id=0Sex2H5Jnn){: .btn--research} [arXiv](https://arxiv.org/abs/2509.18458){: .btn--research} [code](https://github.com/kaiserdan/cogniload){: .btn--research} [openreview](https://openreview.net/forum?id=0Sex2H5Jnn){: .btn--research}
 
 
 <img style="float: left;" src="/images/AAL.png" width="300"/> As algorithms make more **decisions that affect people’s lives**. It is crucial that we understand their reasoning.
