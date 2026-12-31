@@ -69,7 +69,7 @@ Recent News
 
 Selected Publications
 ======
-<img style="float: left;" src="/images/2PTC.png" width="300"/> When large language models are compressed, a quantizer such as GPTQ fits a small set of allowed values (a codebook) on the original weights. We refit the codebook on that trajectory and quantize again from the same starting weights and achieve **a new SotA on challenging 2-bit post-training quantization of frontier models**.
+<img style="float: left;" src="/images/2PTC.png" width="310"/> When large language models are compressed, a quantizer such as GPTQ fits a small set of allowed values (a codebook) on the original weights. We refit the codebook on that trajectory and quantize again from the same starting weights and achieve **a new SotA on challenging 2-bit post-training quantization of frontier models**.
 
 Josep Peiró Ramos, Ola Karlstad, Adrian Duric, Christina Runkel, Ali Ramezani-Kebrya, **Two-pass Trajectory Calibration for Post-training Quantization**, ICLR 2027.  
 [pdf](https://openreview.net/pdf?id=m8YL42U0m0){: .btn--research} [arXiv](https://arxiv.org/abs/2612.37417){: .btn--research} [code](https://github.com/JosepPeiro/2PTC){: .btn--research} [openreview](https://openreview.net/forum?id=m8YL42U0m0)){: .btn--research}
